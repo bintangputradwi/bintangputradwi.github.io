@@ -63,7 +63,7 @@ function Header({ onCv, theme, onTheme }) {
     if (event.relatedTarget && !event.relatedTarget.closest('dialog') && !event.currentTarget.contains(event.relatedTarget)) setMenuOpen(false)
   }}>
     <div className="shell header-inner">
-      <a href="#home" className="wordmark" onClick={() => setMenuOpen(false)} aria-label={`${profile.name}, home`}><span>{profile.name}<span className="wordmark-dot" aria-hidden="true">.</span></span></a>
+      <a href="#home" className="wordmark" onClick={() => setMenuOpen(false)} aria-label={`${profile.name}, home`}><span>Bintang Putra<span className="wordmark-dot" aria-hidden="true">.</span></span></a>
       <nav className="desktop-nav" aria-label="Main navigation">
         {navigation.map(({ id, label }) => <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined}>{label}</a>)}
       </nav>
@@ -91,11 +91,11 @@ function SectionLabel({ number, children }) {
 function Hero({ onCv }) {
   const nameWords = profile.name.split(' ')
   return <section id="home" className="hero shell" aria-labelledby="hero-title">
-    <div className="hero-topline"><span>Personal portfolio</span><span>Development & problem solving</span></div>
+    <div className="hero-topline"><span>Personal portfolio</span><span>Backend development · Business applications</span></div>
     <div className="hero-grid">
       <div className="hero-copy">
         <h1 id="hero-title">{nameWords.slice(0, 2).join(' ')} <span>{nameWords.slice(2).join(' ')}.</span></h1>
-        <p className="hero-role">Web Developer <span className="ampersand">&</span><br />Information Systems Graduate</p>
+        <p className="hero-role">Web Developer <span className="ampersand">/</span> Information Systems Graduate</p>
         <p className="hero-description">{profile.introduction}</p>
         <div className="flex flex-wrap items-center gap-3 hero-buttons">
           <a className="button button-primary" href="#projects">View Projects <ArrowDown size={17} aria-hidden="true" /></a>
@@ -103,17 +103,19 @@ function Hero({ onCv }) {
         </div>
         <div className="hero-socials"><SocialLink type="GitHub" /><SocialLink type="LinkedIn" /></div>
       </div>
-      <aside className="hero-aside" aria-label="Background and interests">
-        <p className="aside-kicker">The way I see it</p>
-        <p className="hero-statement">Understand the problem.<br /><em>Build something useful.</em></p>
+      <aside className="hero-aside" aria-label="Current internship">
+        <p className="aside-kicker"><BriefcaseBusiness size={17} aria-hidden="true" />Current role</p>
+        <p className="hero-statement"><span>{experience[0].role.split(' ').slice(0, -1).join(' ')}</span><em>{experience[0].role.split(' ').at(-1)}.</em></p>
+        <p className="aside-company">{experience[0].company}</p>
+        <p className="aside-period">{experience[0].period}</p>
         <div className="profile-facts">
-          <div><span className="fact-label">Background</span><p>Information Systems</p><span className="fact-detail">Universitas Pamulang</span></div>
-          <div><span className="fact-label">Areas of interest</span><p>Web development & QA Testing</p><span className="fact-detail">Web applications · IT support</span></div>
+          <div><span className="fact-label">Working with</span><p>Laravel · PHP · JavaScript</p></div>
+          <div><span className="fact-label">Building</span><p>Project dashboards & business applications</p></div>
         </div>
         <a href="#about" className="text-link">A little more about me <ArrowDown size={16} aria-hidden="true" /></a>
       </aside>
     </div>
-    <div className="hero-bottomline"><span>Curious about systems. Thoughtful about interfaces.</span><a href="#projects">Selected work <ArrowDown size={14} aria-hidden="true" /></a></div>
+    <div className="hero-bottomline"><span>PHP / Laravel / MySQL<span className="hero-stack-note">Backend development & practical problem solving</span></span><a href="#projects">Selected work <ArrowDown size={14} aria-hidden="true" /></a></div>
   </section>
 }
 
@@ -152,7 +154,7 @@ function Projects({ onProject }) {
   const [filter, setFilter] = useState('All')
   const visibleProjects = projects.filter((project) => filter === 'All' || project.category === filter || project.categories?.includes(filter))
   return <section id="projects" className="section shell projects-section" aria-labelledby="projects-title">
-    <div className="section-heading"><div><SectionLabel number="03">Projects</SectionLabel><h2 id="projects-title">Learning, put into practice<span className="accent">.</span></h2></div><p>School systems, operational workflows,<br className="desktop-break" /> and decision support.</p></div>
+    <div className="section-heading"><div><SectionLabel number="03">Projects</SectionLabel><h2 id="projects-title">Selected projects<span className="accent">.</span></h2></div><p>School systems, operational workflows,<br className="desktop-break" /> and decision support.</p></div>
     <div className="project-filters" role="group" aria-label="Filter projects by category">
       {projectFilters.map((category) => <button key={category} aria-pressed={filter === category} onClick={() => setFilter(category)}>{category}</button>)}
     </div>
@@ -161,6 +163,7 @@ function Projects({ onProject }) {
       {visibleProjects.map((project) => <article className={`project-card${project.featured ? ' project-card-featured' : ''}`} key={project.id}>
         <div className="project-content">
           <div className="project-heading">
+            <span className="project-index" aria-hidden="true">{String(projects.indexOf(project) + 1).padStart(2, '0')}</span>
             <div className="project-meta"><span>{project.details.type}</span><span>{project.category}</span></div>
             {project.isPlaceholder && <p className="placeholder-notice">Placeholder project. Replace with verified information.</p>}
             <h3>{project.name}</h3>
@@ -260,12 +263,12 @@ export default function App() {
       const saved = localStorage.getItem('portfolio-theme')
       if (saved === 'light' || saved === 'dark') return saved
     } catch { /* Theme remains usable when storage is unavailable. */ }
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    return 'dark'
   })
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#19221f' : '#f7f7f2')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#141715' : '#f5f4ec')
     try { localStorage.setItem('portfolio-theme', theme) } catch { /* A saved preference is optional. */ }
   }, [theme])
 

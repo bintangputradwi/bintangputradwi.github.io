@@ -1,5 +1,29 @@
 # Design rationale
 
+## Current direction, 23 December 2026
+
+The owner requested a more engaging appearance and chose a dark theme with a strong accent. Reading this as a personal developer portfolio for recruiters and hiring teams, using charcoal surfaces, lime accents, large sans-serif identity type, and varied section compositions. Dials: **ENERGY 3 / RHYTHM 3 / MOTION 1**.
+
+| Decision | Reason |
+| --- | --- |
+| Charcoal as the default | Directly follows the owner's selected dark direction; a working light toggle preserves visitor choice. Saved theme preferences remain respected. |
+| Lime on the name, primary action, current role, and contact panel | Establishes the portfolio's visual identity and highlights the information recruiters should notice first. Lime is a deliberate identity choice within the requested strong-accent direction. |
+| Warm light mode with an olive accent | Preserves the same identity with readable contrast when visitors choose the light theme. |
+| Large DM Sans name in two lines | Makes the owner's full identity the opening focal point. The existing local variable font stays readable without third-party font requests or a decorative terminal aesthetic. |
+| Compact text wordmark | Keeps the full desktop navigation comfortable; the accessible name still contains the owner's full name. No separate logo asset was generated. |
+| Current Colliers internship panel | Replaces the generic statement with a concrete current role, using the supplied CV and current experience record. |
+| Work history in dated rows | Makes chronology and duties easier to scan than equally weighted columns, with the current role highlighted. |
+| Two-column skill groups | Lets recruiters compare capabilities while wrapping naturally into one column on mobile. Learning labels remain explicit. |
+| Featured academic project followed by numbered project rows | Gives the academic final project priority while keeping four text-only projects easy to compare. Numbers are list indices, not performance claims. |
+| Bounded contact panel | Makes the actual email and profile actions the focal point at the end of the page. Its local foreground colors are chosen for the accent background. |
+| Corners of 4px, 6px, and 10–12px | Distinguishes technology labels, controls, and larger panels without pill-shaped surfaces. |
+| 160ms hover feedback, reduced-motion override | Confirms that controls are interactive without scroll choreography, looping effects, or entrance animation. |
+| Different section structures and spacing | Separates introduction, chronology, skills, projects, education, and contact according to their content rather than repeating a card template. |
+
+Existing download, menu, section-navigation, dialog, filter, contact, and theme behavior is retained. No screenshots, new illustration assets, decorative grids, glows, gradients, fake testimonials, invented availability claims, or additional credentials were introduced.
+
+## Previous direction, historical
+
 Reading this as a personal developer portfolio for recruiters and hiring teams, using an editorial layout, restrained color, and deliberate type hierarchy. Dials: **ENERGY 2 / RHYTHM 2 / MOTION 1**.
 
 The user supplied the direction: professional, clearly structured, restrained, responsive, and without invented credentials. `.codex/skills/DESIGN.md` was read first; it is empty. The user chose antislop during implementation and again in the final audit. All four requested skills were read. The companion skills were found in the existing local anti-slop marketplace checkout.

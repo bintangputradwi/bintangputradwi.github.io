@@ -65,7 +65,7 @@ The earlier [Vercel guide](DEPLOY_VERCEL.md) and configuration remain available 
 
 `index.html` includes the page title, description, Open Graph text, and social-card text. A canonical URL, `og:url`, and social-preview image are intentionally omitted until a real domain and approved image are available. Update these once you have them.
 
-The interface includes semantic landmarks, a skip link, visible keyboard focus, labeled mobile navigation, native dialogs with focus restoration, a reduced-motion preference, light/dark themes, and 44px touch targets. The theme preference is saved locally on the visitor’s device. No analytics or remote font requests are included; the Latin DM Sans variable font is bundled locally.
+The interface includes semantic landmarks, a skip link, visible keyboard focus, labeled mobile navigation, native dialogs with focus restoration, a reduced-motion preference, light/dark themes, and 44px touch targets. New visitors see the owner-selected dark charcoal and lime design; saved theme preferences remain respected. The theme preference is saved locally on the visitor’s device. No analytics or remote font requests are included; the Latin DM Sans variable font is bundled locally.
 
 ## Design and verification
 
