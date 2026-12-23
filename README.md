@@ -23,7 +23,7 @@ The production build is written to `dist/`.
 
 ## Add your content
 
-Edit `src/data/portfolio.js`. The supplied CV, email, LinkedIn URL, education, employment, and training have been added. Missing GitHub and project URLs remain `null` and display honest availability messages.
+Edit `src/data/portfolio.js`. The updated owner-supplied CV, email, GitHub and LinkedIn URLs, education, employment, and training have been added. Missing project URLs remain `null` and display honest availability messages.
 
 | Field | What to supply |
 | --- | --- |
@@ -57,7 +57,7 @@ The build reads the base path from GitHub Pages, supporting both account sites (
 
 No secrets, database, or server functions are required. The workflow uses the GitHub-provided token. The single page uses section anchors and needs no SPA routing rewrite. See the [official Vite GitHub Pages guide](https://vite.dev/guide/static-deploy.html#github-pages).
 
-The GitHub Pages configuration is prepared locally. Publishing still requires uploading the project to the target repository and enabling Pages there.
+The portfolio is published at [bintangputradwi.github.io](https://bintangputradwi.github.io/). Push updates to `main` in the target repository to run the deployment workflow.
 
 The earlier [Vercel guide](DEPLOY_VERCEL.md) and configuration remain available for existing deployments. GitHub Pages does not use them.
 

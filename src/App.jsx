@@ -121,7 +121,7 @@ function About() {
   return <section id="about" className="section shell about-grid" aria-labelledby="about-title">
     <div><SectionLabel number="01">About</SectionLabel><h2 id="about-title">A systems mindset.<br /><em>A developer’s curiosity.</em></h2></div>
     <div className="about-copy">
-      <p>I’m {profile.fullName}, an Information Systems graduate from Universitas Pamulang. I build web applications with PHP, JavaScript, and MySQL, with an interest in clear interfaces and practical workflows.</p>
+      <p>I’m {profile.fullName}, an Information Systems graduate from Universitas Pamulang. I build web applications with PHP, Laravel, and MySQL, focusing on backend development and business workflows. I hold a BNSP Programmer Certificate of Competence.</p>
       <p>Alongside web development, my IT support foundation includes PC and laptop troubleshooting, Windows and software installation, printers, and basic LAN/Wi-Fi networking. My operations experience has also taught me to keep accurate records, document problems, and coordinate with a team.</p>
       <div className="career-focus"><span className="fact-label">Roles I’m working toward</span><p>Web Developer · Frontend Developer<br />Junior Full Stack Developer · IT Support</p></div>
     </div>

@@ -2,28 +2,28 @@ export const profile = {
   name: 'Bintang Putra Dwi Pamungkas',
   fullName: 'Bintang Putra Dwi Pamungkas',
   role: 'Web Developer & Information Systems Graduate',
-  introduction: 'I’m an Information Systems graduate with a foundation in web development and IT support. My projects focus on school administration, operational workflows, and decision support.',
+  introduction: 'I’m an Information Systems graduate currently working as an Information Technology Intern at PT Colliers International Indonesia. I build web applications with PHP, Laravel, and MySQL, with a focus on backend development and business workflows.',
   university: 'Universitas Pamulang',
   degree: 'Information Systems',
-  educationPeriod: '2022–2026',
+  educationPeriod: 'September 2022 – August 2026',
   gpa: '3.60',
   email: 'bintangputra363@gmail.com',
-  // TODO: Add the verified GitHub profile URL when supplied.
-  githubUrl: null,
+  githubUrl: 'https://github.com/bintangputradwi',
   linkedinUrl: 'https://www.linkedin.com/in/bintang-putra/',
   cvUrl: `${import.meta.env.BASE_URL}documents/bintang-putra-cv.pdf`,
 }
 
 export const experience = [
-  { role: 'Production Operator Intern', company: 'PT Roda Prima Lancar', period: 'July 2023 – December 2025', description: 'Recorded production results, monitored processes, documented issues, and coordinated with the team to keep work running smoothly.' },
-  { role: 'Operations Administrator', company: 'Kamsia Boba', period: 'April 2020 – September 2022', description: 'Managed stock records, transactions, daily reports, data checks, and stocktaking.' },
+  { role: 'Information Technology Intern', company: 'PT Colliers International Indonesia', period: 'October 2026 – Present', description: 'Developed a Laravel dashboard with PHP, JavaScript, and Bootstrap for financial summaries and project status. Integrated an interactive Gantt chart with task management and Microsoft Project schedule imports, an S-curve comparing planned and actual progress, contractor and work-package filters, donut charts, and database-backed detail modals.' },
+  { role: 'Production Operator', company: 'PT Roda Prima Lancar', period: 'July 2023 – December 2025', description: 'Logged daily production data, inspected the production line, and flagged irregularities for the technical team.' },
+  { role: 'Admin', company: 'Kamsia Boba', period: 'April 2020 – September 2022', description: 'Conducted physical inventory counts and used Microsoft Excel to track stock levels and record daily and monthly expenses.' },
 ]
 
 export const training = {
   provider: 'Techpolitan',
   name: 'Full Stack Intensive Bootcamp',
   period: 'February – April 2023',
-  description: 'Studied HTML, CSS, Bootstrap, JavaScript, jQuery, APIs, MySQL, Node.js, and Express.js. Completed a final web application project using Node.js and MySQL.',
+  description: 'Completed scholarship-funded training in Node.js, Express.js, MySQL, and REST APIs.',
 }
 
 export const navigation = [
@@ -37,7 +37,7 @@ export const navigation = [
 
 export const skillGroups = [
   { name: 'Frontend', description: 'Structure, styling, and interaction', skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS', 'Bootstrap'] },
-  { name: 'Backend knowledge', description: 'Application logic and frameworks', skills: ['PHP', 'Laravel'] },
+  { name: 'Backend knowledge', description: 'Application logic and frameworks', skills: ['PHP', 'Laravel', 'Node.js (learning)'] },
   { name: 'Database', description: 'Working with structured data', skills: ['MySQL', 'SQL'] },
   { name: 'QA Testing', description: 'Software testing and quality checks', skills: ['Manual Testing', 'Black-Box Testing', 'Functional Testing', 'Regression Testing', 'Test Case Drafting', 'PHPUnit', 'Postman'] },
   { name: 'Tools', description: 'Development and version control', skills: ['Git', 'GitHub', 'VS Code', 'Laragon', 'XAMPP', 'Microsoft Excel'] },
