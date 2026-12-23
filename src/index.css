@@ -25,9 +25,6 @@
   --accent: #c6f26a;
   --accent-hover: #d8ff89;
   --button-text: #18200f;
-  --on-accent-muted: #344325;
-  --on-accent-line: #7a9847;
-  --on-accent-surface: #b5df5d;
   --focus: #c6f26a;
   color: var(--ink);
   background: var(--page);
@@ -44,9 +41,6 @@
   --accent: #3a571e;
   --accent-hover: #294111;
   --button-text: #ffffff;
-  --on-accent-muted: #e2ebd7;
-  --on-accent-line: #a4b58f;
-  --on-accent-surface: #2f4818;
   --focus: #3a571e;
 }
 
@@ -194,10 +188,9 @@ h2 em { font-style: normal; color: var(--muted); }
 .training-record { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.75rem; }
 .training-record h3 { margin-top: .7rem; font-size: 1.2rem; font-weight: 550; letter-spacing: -.025em; }
 .training-record .education-note { max-width: none; }
-.contact-grid { --ink: var(--button-text); --muted: var(--on-accent-muted); --line: var(--on-accent-line); --surface: var(--on-accent-surface); --focus: var(--button-text); display: grid; gap: 2rem; background: var(--accent); color: var(--ink); padding: 2rem 1.5rem; margin-block: 4.5rem; border-radius: 12px; }
+.contact-grid { display: grid; gap: 2rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); padding: 2rem 1.5rem; margin-block: 4.5rem; border-radius: 12px; }
 .contact-grid h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); }
-.contact-grid .section-label > span { color: var(--muted); }
-.contact-grid h2 em { color: inherit; }
+.contact-grid h2 em { color: var(--accent); }
 .contact-intro { max-width: 400px; color: var(--muted); font-size: .85rem; line-height: 1.9; margin-top: 1.5rem; }
 .contact-list { align-self: center; }
 .contact-row { display: flex; align-items: center; gap: 1rem; min-height: 86px; padding: 1.1rem .15rem; border-bottom: 1px solid var(--line); }
@@ -206,7 +199,8 @@ h2 em { font-style: normal; color: var(--muted); }
 .contact-row > div { flex: 1; min-width: 0; }
 .contact-label { display: block; font-size: .8rem; font-weight: 650; }
 .contact-value { display: block; font-size: .77rem; color: var(--muted); margin-top: .4rem; overflow-wrap: anywhere; }
-a.contact-row:hover { background: var(--surface); }
+a.contact-row:hover { background: var(--surface-raised); }
+a.contact-row:hover .contact-label, a.contact-row:hover > svg:last-child { color: var(--accent); }
 .contact-placeholder-note { color: var(--muted); font-size: .7rem; margin-top: 1rem; line-height: 1.6; }
 .site-footer { border-top: 1px solid var(--line); padding-block: 1.75rem; }
 .footer-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }

@@ -7,7 +7,7 @@ The owner requested a more engaging appearance and chose a dark theme with a str
 | Decision | Reason |
 | --- | --- |
 | Charcoal as the default | Directly follows the owner's selected dark direction; a working light toggle preserves visitor choice. Saved theme preferences remain respected. |
-| Lime on the name, primary action, current role, and contact panel | Establishes the portfolio's visual identity and highlights the information recruiters should notice first. Lime is a deliberate identity choice within the requested strong-accent direction. |
+| Lime on the name, primary action, current role, and contact heading | Establishes the portfolio's visual identity and highlights the information recruiters should notice first. Following the owner's feedback, contact uses a charcoal panel with lime restricted to heading text and interaction feedback. |
 | Warm light mode with an olive accent | Preserves the same identity with readable contrast when visitors choose the light theme. |
 | Large DM Sans name in two lines | Makes the owner's full identity the opening focal point. The existing local variable font stays readable without third-party font requests or a decorative terminal aesthetic. |
 | Compact text wordmark | Keeps the full desktop navigation comfortable; the accessible name still contains the owner's full name. No separate logo asset was generated. |
@@ -15,7 +15,7 @@ The owner requested a more engaging appearance and chose a dark theme with a str
 | Work history in dated rows | Makes chronology and duties easier to scan than equally weighted columns, with the current role highlighted. |
 | Two-column skill groups | Lets recruiters compare capabilities while wrapping naturally into one column on mobile. Learning labels remain explicit. |
 | Featured academic project followed by numbered project rows | Gives the academic final project priority while keeping four text-only projects easy to compare. Numbers are list indices, not performance claims. |
-| Bounded contact panel | Makes the actual email and profile actions the focal point at the end of the page. Its local foreground colors are chosen for the accent background. |
+| Bounded charcoal contact panel | Keeps email and profile actions grouped while matching the page's existing surfaces. The owner found a full lime background too bright; standard foreground colors and a subtle border retain readable separation. |
 | Corners of 4px, 6px, and 10–12px | Distinguishes technology labels, controls, and larger panels without pill-shaped surfaces. |
 | 160ms hover feedback, reduced-motion override | Confirms that controls are interactive without scroll choreography, looping effects, or entrance animation. |
 | Different section structures and spacing | Separates introduction, chronology, skills, projects, education, and contact according to their content rather than repeating a card template. |
