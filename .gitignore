@@ -1,11 +1,12 @@
 node_modules/
 dist/
-.vercel/
 .env
 .env.*
 !.env.example
 *.log
+.vercel/
 .qa/
-
-.vercel
-.env*
+.codex/
+.agents/
+.aws/
+AGENTS.md
